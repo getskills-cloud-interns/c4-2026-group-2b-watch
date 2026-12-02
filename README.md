@@ -4,10 +4,10 @@
 This repository contains the Terraform infrastructure for the Watch It project.
 
 ## Team Structure
-- Member 1: Network discovery and security groups
-- Member 2: Database infrastructure
-- Member 3: Application Load Balancer and target group
-- Member 4: ECS infrastructure
+- Ijero: Network discovery and security groups
+- Williams: Database infrastructure
+- Amos: Application Load Balancer and target group
+- Jenny: ECS infrastructure
 
 ## AWS Configuration
 - Region: eu-west-1
