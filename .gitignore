@@ -1,0 +1,21 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+
+# Sensitive variable files
+terraform.tfvars
+*.auto.tfvars
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Operating system
+.DS_Store
+Thumbs.db
