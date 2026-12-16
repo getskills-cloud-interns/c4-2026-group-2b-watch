@@ -20,3 +20,17 @@ provider "aws" {
     }
   }
 }
+
+# infra/versions.tf - add this INSIDE the existing terraform { } block
+ 
+terraform {
+  required_version = "~> 1.9"
+ 
+  backend "s3" {
+    bucket         = "group2b-tfstate-722720288335"   # YOUR bucket
+    key            = "infra/terraform.tfstate"
+    region         = "eu-west-1"
+    dynamodb_table = "group2b-tflock"  # YOUR table
+    encrypt        = true
+  }
+}
